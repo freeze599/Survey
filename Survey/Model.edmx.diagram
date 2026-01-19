@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="12fa6a7de60046ab941f2ebea3a521c9" Name="Diagram1">
+        <EntityTypeShape EntityType="Survey2_resModel.Answer" Width="1.5" PointX="6.875" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Survey2_resModel.GroupName" Width="1.5" PointX="1.5" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Survey2_resModel.Person" Width="1.5" PointX="0.75" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Survey2_resModel.Question" Width="1.5" PointX="3" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Survey2_resModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Survey2_resModel.Test" Width="1.5" PointX="0.75" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Survey2_resModel.TestResult" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="Survey2_resModel.FK_Answer_Question1" ManuallyRouted="false" />
+        <AssociationConnector Association="Survey2_resModel.FK_Answers_TestResults" ManuallyRouted="false" />
+        <AssociationConnector Association="Survey2_resModel.FK_Persons_GroupName" ManuallyRouted="false" />
+        <AssociationConnector Association="Survey2_resModel.FK_TestResult_Person" ManuallyRouted="false" />
+        <AssociationConnector Association="Survey2_resModel.FK_Questions_Tests" ManuallyRouted="false" />
+        <AssociationConnector Association="Survey2_resModel.FK_TestResults_Tests" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
